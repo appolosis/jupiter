@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Jupiter</string>
+    <string name="start">Start Casting</string>
+    <string name="stop">Stop Casting</string>
+    <string name="status_idle">Idle</string>
+    <string name="status_casting">Casting…</string>
+    <string name="status_permission_denied">Screen capture permission denied</string>
+    <string name="scan_qr">Scan QR to Connect</string>
+    <string name="host_hint">Host (PC IP, or 127.0.0.1 for USB)</string>
+    <string name="port_hint">Port</string>
+</resources>

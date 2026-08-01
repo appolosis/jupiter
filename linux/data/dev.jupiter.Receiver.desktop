@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Jupiter
+Comment=Low-latency screen casting receiver for Android phones
+Exec=/home/appolo/Documents/jupiter/linux/.venv/bin/python -m jupiter
+Path=/home/appolo/Documents/jupiter/linux
+Icon=video-display
+Terminal=false
+Categories=Utility;AudioVideo;
+StartupNotify=true

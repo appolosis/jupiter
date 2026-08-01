@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.Jupiter" parent="Theme.AppCompat.DayNight.NoActionBar" />
+</resources>
