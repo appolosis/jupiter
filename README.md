@@ -1,8 +1,9 @@
 # Jupiter
 
-A from-scratch, low-latency phone-to-CachyOS screen casting app, in the spirit
-of RedMagic's Smart Cast. No scrcpy dependency — the capture, encoding, and
+A from-scratch, low-latency phone-to-CachyOS screen casting app. No scrcpy dependency — the capture, encoding, and
 receiving pipeline are all custom.
+
+MADE FULLY FROM CLAUDE CUZ IM LAZY
 
 ```
 CachyOS desktop (server)                    Android phone (client)
